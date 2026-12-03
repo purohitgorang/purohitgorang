@@ -23,12 +23,12 @@
 
 | Project | Domain | Operational Problem Solved & Architecture |
 |---|---|---|
-| [**Drone Hawk X**](https://github.com/purohitgorang/dronewatch-surveillance) | Perimeter Defense & Edge Vision | Detects unauthorized low-altitude drones and multi-rotors in restricted airspaces where radar has blind spots; operates 100% air-gapped without cloud latency; rejects video replay attacks. |
-| [**Bluestar Employment**](https://bluestaremployment.com/) | Distributed Web & Systems | Live commercial recruitment platform connecting talent across India; zero-code Google Sheets CMS for HR recruiters, serverless applicant routing, and zero recurring hosting OpEx on global Edge CDN. |
 | [**Biometric Attendance for ERP**](https://github.com/purohitgorang/face-detection-biometrics) | Enterprise Systems & Computer Vision | Solves proxy clock-ins ('buddy-punching') and replaces costly proprietary biometric hardware for **Odoo ERP** (built during **Acespritech Solutions** internship); on-device face verification with active blink liveness. |
+| [**Bluestar Employment**](https://bluestaremployment.com/) | Distributed Web & Systems | Live commercial recruitment platform connecting talent across India; zero-code Google Sheets CMS for HR recruiters, serverless applicant routing, and zero recurring hosting OpEx on global Edge CDN. |
+| [**EDITH**](https://github.com/purohitgorang/edith-security) | Cloud & AppSec Auditing | Multi-domain Python security scanner auditing cloud IAM/S3/Security Groups, OWASP web headers, hardcoded secrets, and Dockerfiles with 0–100 scoring and HTML/JSON reports. |
+| [**Drone Hawk X**](https://github.com/purohitgorang/dronewatch-surveillance) | Perimeter Defense & Edge Vision | Detects unauthorized low-altitude drones and multi-rotors in restricted airspaces where radar has blind spots; operates 100% air-gapped without cloud latency; rejects video replay attacks. |
 | [**AuraAssess**](https://github.com/purohitgorang/auraassess-multimodal-ai) | Candidate Rehearsal & DSP | Private self-rehearsal platform helping job candidates overcome interview anxiety; streams real-time speech pacing and composure telemetry in-memory with zero cloud recording. |
 | [**HyTrace**](https://github.com/purohitgorang/hytrace-marketplace) | CleanTech & Provenance | Prevents carbon credit double-counting and corporate greenwashing; validates clean hydrogen output directly from power plant telemetry with permanent on-chain token retirement. |
-| [**EDITH**](https://github.com/purohitgorang/edith-security) | Cloud & AppSec Auditing | Multi-domain Python security scanner auditing cloud IAM/S3/Security Groups, OWASP web headers, hardcoded secrets, and Dockerfiles with 0–100 scoring and HTML/JSON reports. |
 | [**Developer Portfolio**](https://purohitgorang.github.io/developer-portfolio/) ([Repo](https://github.com/purohitgorang/developer-portfolio)) | Frontend & Systems | Live Neo-Brutalist engineering portfolio featuring verified project benchmarks, interactive system architecture flowcharts, and zero external layout frameworks. |
 
 ---
