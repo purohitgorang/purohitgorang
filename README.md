@@ -2,7 +2,7 @@
 
 # Gorang Purohit
 
-### Security-Focused Software Engineer • Applied AI & Defensive Systems
+### Computer Science Engineering (CSE) Student • Cybersecurity & Software
 
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/GorangPurohit)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gorangpurohit)
