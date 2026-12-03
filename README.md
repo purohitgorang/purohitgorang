@@ -28,6 +28,7 @@
 | [**Biometric Attendance for ERP**](https://github.com/purohitgorang/face-detection-biometrics) | Enterprise Systems & Computer Vision | Solves proxy clock-ins ('buddy-punching') and replaces costly proprietary biometric hardware for **Odoo ERP** (built during **Acespritech Solutions** internship); on-device face verification with active blink liveness. |
 | [**AuraAssess**](https://github.com/purohitgorang/auraassess-multimodal-ai) | Candidate Rehearsal & DSP | Private self-rehearsal platform helping job candidates overcome interview anxiety; streams real-time speech pacing and composure telemetry in-memory with zero cloud recording. |
 | [**HyTrace**](https://github.com/purohitgorang/hytrace-marketplace) | CleanTech & Provenance | Prevents carbon credit double-counting and corporate greenwashing; validates clean hydrogen output directly from power plant telemetry with permanent on-chain token retirement. |
+| [**EDITH**](https://github.com/purohitgorang/edith-security) | Cloud & AppSec Auditing | Multi-domain Python security scanner auditing cloud IAM/S3/Security Groups, OWASP web headers, hardcoded secrets, and Dockerfiles with 0–100 scoring and HTML/JSON reports. |
 | [**Developer Portfolio**](https://purohitgorang.github.io/developer-portfolio/) ([Repo](https://github.com/purohitgorang/developer-portfolio)) | Frontend & Systems | Live Neo-Brutalist engineering portfolio featuring verified project benchmarks, interactive system architecture flowcharts, and zero external layout frameworks. |
 
 ---
@@ -38,6 +39,7 @@
 AI & Computer Vision : PyTorch (CUDA), YOLOv8, OpenCV (YuNet & SFace), ONNX Runtime, MediaPipe, Anti-Spoofing (PAD)
 Applied ML & DSP     : Scikit-learn (Isolation Forest, Random Forest), Audio DSP (MFCCs, Pitch Telemetry), Multimodal Fusion
 Backend & Systems    : Python (FastAPI, Flask), WebSockets, Docker, Linux (Ubuntu, Kali), REST APIs & Microservices
+Cloud & AppSec       : AWS Security Basics (IAM, S3, Security Groups), OWASP Top 10, CSP / HSTS Headers, Secret & Container Audits
 Security & Protocols : Scapy, Wireshark, TCP/IP, OSI Model, ARP, DNS, TLS, Packet Analysis & Threat Telemetry
 CS Fundamentals      : Data Structures & Algorithms, Operating Systems, Computer Networks
 ```
