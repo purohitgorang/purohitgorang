@@ -53,9 +53,9 @@ CS Fundamentals      : Data Structures & Algorithms, Operating Systems, Computer
   * **Architectural Mentorship:** Delivered **12+ hours of technical mentorship** to finalist teams, guiding system design decisions, API structures, and live debugging under time constraints.
   * **Community Leadership:** Coordinated cross-functional volunteer teams across operations, communications, and infrastructure, supporting and engaging an active community of **1,600+ student developers**.
 
-* **India Blockchain Week (IBW) — Volunteer Lead & Sponsor Coordination**
+* **India Blockchain Week (IBW) — Institutional Forum & Volunteer Operations**
   * **Institutional Forum (IF) Operations:** Started on the core operations crew for IBW's closed-door [Institutional Forum](https://indiablockchainweek.com/institutional-forum)—managing access flow, room logistics, and attendee coordination for visiting banking executives, regulators, and enterprise leaders.
-  * **Volunteer Management & Delegation:** Stepped up to **Lead Volunteer**, taking responsibility for onboarding, role delegation, and shift management for the on-ground volunteer team across conference halls and sponsor zones.
+  * **Volunteer Management & Delegation:** Tasked by event organizers with coordinating on-ground volunteers—taking responsibility for onboarding, role delegation, and shift management across conference halls and sponsor zones.
   * **Sponsor & Partner Coordination:** Worked directly with event sponsors and exhibitor booths to ensure their deliverables, stage requirements, and logistics ran smoothly, solving real-time bottlenecks so brand partners had a seamless experience.
 
 ---
